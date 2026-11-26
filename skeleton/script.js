@@ -19,7 +19,7 @@ console.log(books[0])
  */
 
 /* ==========================================================================
- * F901 도서 목록 출력 (팀원 A)
+ * F901 도서 목록 출력 (최재호)
  * ========================================================================== */
 const DEFAULT_COVER = 'stack-of-books.png'
 const bookListRow = document.querySelector('#book-list-row')
@@ -94,7 +94,7 @@ const renderHome = (emptyMessage) => renderBooks(bookListRow, displayedBooks, em
 
 
 /* ==========================================================================
- * F902 검색 기능 (팀원 A)
+ * F902 검색 기능 (최재호)
  * ========================================================================== */
 const searchForm = document.querySelector('#search-form')
 const searchInput = document.querySelector('#search-input')
@@ -132,7 +132,7 @@ searchResetBtn.addEventListener('click', resetSearch)
 
 
 /* ==========================================================================
- * F903 도서 데이터 입력 탭 (팀원 B)
+ * F903 도서 데이터 입력 탭 (최기영)
  * ========================================================================== */
 // nav-link의 data-tab 값과 `${tab}-container` id를 매칭하여 화면 전환
 const navLinks = document.querySelectorAll('.navbar .nav-link[data-tab]')
@@ -155,7 +155,7 @@ navLinks.forEach((link) => {
 
 
 /* ==========================================================================
- * F904 도서 데이터 추가 (팀원 B)
+ * F904 도서 데이터 추가 (최기영)
  * ========================================================================== */
 const createForm = document.querySelector('#create-form')
 const createErrors = document.querySelector('#create-book-errors')
@@ -217,7 +217,7 @@ createForm.addEventListener('submit', (event) => {
 
 
 /* ==========================================================================
- * F905 즐겨찾기 기능 (팀원 A)
+ * F905 즐겨찾기 기능 (최재호)
  * ========================================================================== */
 const favoriteListRow = document.querySelector('#favorite-list-row')
 // 도서 데이터에 고유 id가 없으므로 도서 객체 참조 자체를 저장
