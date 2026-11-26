@@ -105,9 +105,11 @@ master  ── 제출용(최종) 브랜치, develop이 완성되면 병합
 
 ### 3.5 커밋 내역
 
-> GitLab의 Repository > Graph 화면 캡처를 아래에 첨부합니다.
+GitLab의 Repository > Graph 화면입니다.
 
-<!-- ![commit graph](images/commit_graph.png) -->
+![commit graph](images/commit_graph.png)
+
+> 제출용 저장소에는 최종 결과가 `제출` 커밋 하나로 올라가 있습니다. 그래서 그래프에는 브랜치와 병합 기록 없이 `master`의 커밋만 일렬로 보입니다.
 
 ---
 
