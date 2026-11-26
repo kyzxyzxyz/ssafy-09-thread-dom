@@ -10,10 +10,10 @@ AI 기반 도서 분석과 창작 지원 통합 솔루션 서비스의 **도서 
 
 ## 1. 역할 분담
 
-| 팀원 | 담당 요구사항 | 브랜치 |
-| --- | --- | --- |
-| 팀원 A | F901 도서 목록 출력, F902 검색, F905 즐겨찾기 | `feature/F901-book-list`, `feature/F902-search`, `feature/F905-favorites` |
-| 팀원 B | F903 입력 탭 전환, F904 도서 추가, 통합 버그 수정, README | `feature/F903-nav-tab`, `feature/F904-create-book`, `fix/F904-search-reset`, `docs/README` |
+| 팀원 | 담당 요구사항 |
+| --- | --- |
+| 팀원 A | F901 도서 목록 출력, F902 검색, F905 즐겨찾기 |
+| 팀원 B | F903 입력 탭 전환, F904 도서 추가, 통합 버그 수정, README |
 
 ---
 
